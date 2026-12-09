@@ -1,14 +1,34 @@
 # Inkbay Harbor
 
+
 **Plan the bus route. Get to know the people waiting at the stop.**
+
 
 You arrive as mayor of a harbor town with five residents, a town hall, and a single shop. Choose a roadside lot for the first home. As the blocks fill in, decide where the next bus should stop and whether the town can afford to keep it running.
 
+
 Once the paperwork is done, there’s still time to cast a line off the quay. On the walk back, stop and talk to a neighbor. Tomorrow, you might recognize that very street in a comic about someone who lives there.
+
 
 **[Play Inkbay Harbor in your browser](https://tabstory-inkbay-harbor.ochre-cup-7076.chatgpt.site/)** · [Your first day](#your-first-day) · [Life in the harbor](#life-in-the-harbor)
 
+
+![Star Pier Bay in daylight](media/bay.jpg)
+
+*Star Pier Bay at midday. Follow the waterfront from the first row of houses to the towers downtown.*
+
+## Around town
+
+| The neighborhood | A closer look |
+| --- | --- |
+| ![Neighborhood view](media/社区1.jpeg) | ![A second neighborhood view](media/社区2.jpeg) |
+| Plan a neighborhood from above. | Come down to street level and see how it feels to live there. |
+| ![Fishing at the harbor](media/钓鱼.jpeg) | ![Meeting a resident](media/聊天.jpeg) |
+| At the fishing bank, ease off when the line tightens. | Pick a resident and see what they are doing before you start a conversation. |
+
 ## Your first day
+
+
 
 
 1. Open the game and sign in with your personal player key.
@@ -16,7 +36,11 @@ Once the paperwork is done, there’s still time to cast a line off the quay. On
 3. Read your first case at the mayor’s desk. Compare the cost and the effect on residents before signing your decision.
 
 
+
+
 ## Life in the harbor
+
+
 
 
 | When you want to… | Try this |
@@ -28,5 +52,9 @@ Once the paperwork is done, there’s still time to cast a line off the quay. On
 | Take the afternoon off | Go fishing at the quay or visit a leisure facility and watch residents enjoy the place you built. |
 
 
+
+
 The tutorial and neighborhood story open up more activities as you play.
+
+
 
