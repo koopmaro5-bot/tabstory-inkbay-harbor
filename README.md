@@ -1,16 +1,23 @@
 # Inkbay Harbor
 
-A city-building game from TabStory. Start with a town hall, a shop and five neighbors. Where you put the first homes, who can reach work by bus and how you respond to a storm all shape the stories that turn up in the neighborhood paper and in comics.
+**Plan the bus route. Get to know the people waiting at the stop.**
 
-**[Play in your browser](https://tabstory-inkbay-harbor.ochre-cup-7076.chatgpt.site/)** · [Your first day](#your-first-day) · [Life in the harbor](#life-in-the-harbor)
+You arrive as mayor of a harbor town with five residents, a town hall, and a single shop. Choose a roadside lot for the first home. As the blocks fill in, decide where the next bus should stop and whether the town can afford to keep it running.
+
+Once the paperwork is done, there’s still time to cast a line off the quay. On the walk back, stop and talk to a neighbor. Tomorrow, you might recognize that very street in a comic about someone who lives there.
+
+**[Play Inkbay Harbor in your browser](https://tabstory-inkbay-harbor.ochre-cup-7076.chatgpt.site/)** · [Your first day](#your-first-day) · [Life in the harbor](#life-in-the-harbor)
 
 ## Your first day
+
 
 1. Open the game and sign in with your personal player key.
 2. Follow the town clerk to the building menu. Pick a roadside lot for your first home.
 3. Read your first case at the mayor’s desk. Compare the cost and the effect on residents before signing your decision.
 
+
 ## Life in the harbor
+
 
 | When you want to… | Try this |
 | --- | --- |
@@ -20,4 +27,6 @@ A city-building game from TabStory. Start with a town hall, a shop and five neig
 | See what people remember | Check the mailbox, the entertainment paper and the comics. Look for a familiar corner of town in a resident’s story. |
 | Take the afternoon off | Go fishing at the quay or visit a leisure facility and watch residents enjoy the place you built. |
 
+
 The tutorial and neighborhood story open up more activities as you play.
+
