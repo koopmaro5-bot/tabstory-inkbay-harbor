@@ -1,23 +1,23 @@
-# 墨湾港区 · Inkbay Harbor
+# Inkbay Harbor
 
-一座市政府、一间商店、五位街坊。你是墨湾的新市长。第一栋住宅盖在哪里，哪条路先通公交，暴雨天把钱花在哪里，都会改变街坊的日子。有些小事，还会被画进漫画。
+A city-building game from TabStory. Start with a town hall, a shop and five neighbors. Where you put the first homes, who can reach work by bus and how you respond to a storm all shape the stories that turn up in the neighborhood paper and in comics.
 
-**[进入网页版试玩](https://tabstory-inkbay-harbor.ochre-cup-7076.chatgpt.site/)**　·　[第一天怎么玩](#第一天怎么玩)　·　[在墨湾做什么](#在墨湾做什么)
+**[Play in your browser](https://tabstory-inkbay-harbor.ochre-cup-7076.chatgpt.site/)** · [Your first day](#your-first-day) · [Life in the harbor](#life-in-the-harbor)
 
-## 第一天怎么玩
+## Your first day
 
-1. 在浏览器打开试玩入口，使用发给你的个人密钥进入城市。
-2. 跟随值班员的对话，打开建造菜单，选一块临街地，为居民盖起第一栋住宅。
-3. 点一位经过的街坊，看看对方要去哪儿。收到第一份市政案卷时，读一读各方案的花费和影响，再签下决定。
+1. Open the game and sign in with your personal player key.
+2. Follow the town clerk to the building menu. Pick a roadside lot for your first home.
+3. Read your first case at the mayor’s desk. Compare the cost and the effect on residents before signing your decision.
 
-## 在墨湾做什么
+## Life in the harbor
 
-| 你想做什么 | 可以从这里开始 |
+| When you want to… | Try this |
 | --- | --- |
-| 把小镇建大 | 给住宅附近安排工作岗位，留意每天的水电和维护费。新开的公司要招到合适的人，才能发挥作用。 |
-| 看城市动起来 | 选择公交经停的站点，跟一班车穿过街区。等交通设施陆续开放，再把铁路和机场接进城市。 |
-| 认识一个街坊 | 以市长身份和居民交谈。雨天赶路的人和晴天出门闲逛的人，心里惦记的事各不相同。 |
-| 读到自己的城市 | 翻开街坊来信、娱乐报和居民事件漫画，再回到街上看看故事发生的地方。 |
-| 过一个悠闲的下午 | 放下市政案卷，到岸边钓鱼，或去看看居民怎样使用你刚建好的游乐设施。 |
+| Grow a neighborhood | Build homes near jobs and keep an eye on water, power and daily upkeep. A new business needs people with the right skills to fill its vacancies. |
+| Follow a commute | Choose the stops on a bus route and watch passengers board. As the city grows, connect districts by rail and air. |
+| Meet a neighbor | Select a resident to see where they are heading. Talk to them as mayor and hear how the weather and the day’s work are treating them. |
+| See what people remember | Check the mailbox, the entertainment paper and the comics. Look for a familiar corner of town in a resident’s story. |
+| Take the afternoon off | Go fishing at the quay or visit a leisure facility and watch residents enjoy the place you built. |
 
-新功能会随引导和主线逐步开放。你可以先认识这五位街坊，再决定墨湾要长成什么样。
+The tutorial and neighborhood story open up more activities as you play.
